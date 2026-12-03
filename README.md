@@ -146,24 +146,19 @@ GitHub: "aloksingh2005" (https://github.com/aloksingh2005)
 
 ⭐ If you find this project interesting, feel free to explore the repository!
 
-🖥️ Dashboard Preview
+## 🖥️ Dashboard Preview
 
-1. Dashboard Overview
+### 1. Dashboard Overview
+![Dashboard Overview](./dashboard/dashboard-overview.png)
 
-"Dashboard Overview" (dashboard/dashboard-overview.png)
+### 2. Developer Performance
+![Developer Performance](./dashboard/developer-performance.png)
 
-2. Developer Performance
+### 3. Coding Hours Analysis
+![Coding Hours](./dashboard/coding-hours.png)
 
-"Developer Performance" (dashboard/developer-performance.png)
+### 4. Interruptions Analysis
+![Interruptions Dashboard](./dashboard/interruptions-dashboard.png)
 
-3. Coding Hours Analysis
-
-"Coding Hours" (dashboard/coding-hours.png)
-
-4. Interruptions Analysis
-
-"Interruptions Dashboard" (dashboard/interruptions-dashboard.png)
-
-5. Business Insights
-
-"Business Insights" (dashboard/business-insights.png)
+### 5. Business Insights
+![Business Insights](./dashboard/business-insights.png)
